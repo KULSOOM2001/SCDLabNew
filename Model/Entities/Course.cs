@@ -1,14 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
 
-namespace SCD_EF_LAB.Model.Entities
+namespace lab5.Model.Entities
 {
-    [Table("Courses")]
+    [Table("Course")]
     public class Course
     {
         [Column("id")]
@@ -22,7 +22,7 @@ namespace SCD_EF_LAB.Model.Entities
         [Column("credits")]
         public int Credits { get; set; }
 
-        // Navigation Property
-        //public ICollection<Enrollment> Enrollments { get; set; } = new List<Enrollment>();
+       // public ICollection<Enrollment> Enrollments { get; set; } =
+
     }
 }

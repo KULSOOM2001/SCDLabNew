@@ -1,13 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
 
-
-namespace SCD_EF_LAB.Model.Entities
+namespace lab5.Model.Entities
 {
     [Table("Enrollments")]
     public class Enrollment
@@ -23,9 +22,10 @@ namespace SCD_EF_LAB.Model.Entities
 
         [Column("course_id")]
         public int CourseId { get; set; }
-        public Course Course { get; set; } = null!;
+        public Course course { get; set; } = null!;
 
         [Column("grade")]
         public string? Grade { get; set; }
+
     }
 }

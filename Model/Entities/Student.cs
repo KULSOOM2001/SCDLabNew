@@ -1,15 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
 
-
-namespace SCD_EF_LAB.Model.Entities
+namespace lab5.Model.Entities
 {
-    [Table("Students")]
+    [Table("Student")]
     public class Student
     {
         [Column("id")]
@@ -17,13 +16,10 @@ namespace SCD_EF_LAB.Model.Entities
         [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public int Id { get; set; }
 
-        [Column("name")]
+        [Column("Name")]
         public string? Name { get; set; }
 
         [Column("age")]
-        public int Age { get; set; }
-
-        // Navigation Property
-        //public ICollection<Enrollment> Enrollments { get; set; } = new List<Enrollment>();
+        public int Age{ get; set; }
     }
 }
